@@ -1,11 +1,41 @@
-# Python-generated files
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Python bytecode and package artifacts
 __pycache__/
-*.py[oc]
+*.py[cod]
+*.egg-info/
 build/
 dist/
 wheels/
-*.egg-info
 
-# Virtual environments
-.venv
-.env
+# Local virtual environments and tool caches
+.venv/
+venv/
+env/
+.uv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.data/
+
+# Jupyter local checkpoints
+.ipynb_checkpoints/
+
+# Editor and operating system files
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local agent/tool state
+.atl/
+
+# Logs and local recordings
+*.log
+*.vlog

@@ -1,0 +1,9 @@
+ipykernel>=6.29,<7
+langchain>=1.0,<2
+langgraph>=1.0,<2
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+python-dotenv>=1.0,<2
+langchain-google-genai

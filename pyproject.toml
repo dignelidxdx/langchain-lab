@@ -1,13 +1,22 @@
 [project]
 name = "langchain-lab"
 version = "0.1.0"
-description = "Add your description here"
+description = "Curso práctico de LangChain con notebooks y ejercicios"
 readme = "README.md"
 authors = [
     { name = "digneli", email = "digneli14@gmail.com" }
 ]
-requires-python = ">=3.15"
-dependencies = []
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ipykernel>=6.29,<7",
+    "langchain>=1.0,<2",
+    "langgraph>=1.0,<2",
+    "langchain-community",
+    "langchain-openai",
+    "langchain-groq",
+    "langchain-google-genai",
+    "python-dotenv>=1.0,<2",
+]
 
 [project.scripts]
 langchain-lab = "langchain_lab:main"

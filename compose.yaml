@@ -1,0 +1,17 @@
+services:
+  studio:
+    build: ./studio
+    ports:
+      - "127.0.0.1:8501:8501"
+    volumes:
+      - library:/studio/.data
+    environment:
+      OLLAMA_URL: http://ollama:11434
+  ollama:
+    image: ollama/ollama:latest
+    profiles: [ia]
+    volumes:
+      - models:/root/.ollama
+volumes:
+  library:
+  models:
