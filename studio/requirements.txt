@@ -1,0 +1,7 @@
+streamlit>=1.45,<2
+langgraph>=1,<2
+langchain-core>=1,<2
+qdrant-client>=1.14,<2
+reportlab>=4.2,<5
+pypdf>=5,<8
+httpx>=0.27,<1
